@@ -1,0 +1,4 @@
+controller,tests,failures,settled,mean_seconds,completed_rmse_cm
+Fixed,5,2,1,5.3933333333333335,9.999999999999998
+PPO,5,0,5,6.0,4.962695603543035
+SAC,5,0,5,6.0,1.7035027548127517

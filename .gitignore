@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+EM5_*/
+*.zip

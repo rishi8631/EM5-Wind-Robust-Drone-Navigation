@@ -1,0 +1,13 @@
+condition,mean_cm,failures
+PID_dryden,17.564541126171676,0
+PID_dryden_load,17.946416206595526,0
+PID_steady,17.37155075427543,0
+PID_steady_load,17.75077542278147,0
+raw_dryden,17.7703253902249,0
+raw_dryden_load,18.13360325157694,0
+raw_steady,17.54438541133624,0
+raw_steady_load,17.903782605609038,0
+smooth_dryden,17.520479963664997,0
+smooth_dryden_load,17.839274839795948,0
+smooth_steady,17.29498733774364,0
+smooth_steady_load,17.60956184639188,0

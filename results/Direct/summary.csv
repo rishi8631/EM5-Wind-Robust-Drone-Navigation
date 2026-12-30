@@ -1,0 +1,9 @@
+condition,failures,mean_seconds,completed_rmse_cm
+PPO_dryden,3,2.6055555555555556,
+PPO_dryden_load,3,0.8236111111111111,
+PPO_steady,3,2.5541666666666667,
+PPO_steady_load,3,0.8208333333333333,
+SAC_dryden,3,2.0458333333333334,
+SAC_dryden_load,3,1.3083333333333333,
+SAC_steady,3,2.0,
+SAC_steady_load,3,1.2916666666666667,
